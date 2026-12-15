@@ -1,0 +1,7 @@
+# Crawlers read robots.txt only at the root of a host, so this file speaks for
+# the project sites under it as well. All crawlers, AI crawlers included, are
+# welcome everywhere.
+User-agent: *
+Allow: /
+
+Sitemap: https://simoninhochoi.github.io/distanthead/sitemap.xml

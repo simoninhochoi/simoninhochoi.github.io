@@ -1,0 +1,16 @@
+# Inho Choi (최인호 · 崔仁虎)
+
+> Inho Choi is an assistant professor in the Department of Political Science and International Relations at Kyonggi University. He works on East Asian international orders, the US–China rivalry, middle power strategy, planetary order, and the international politics of artificial intelligence.
+
+The homepage lives under /distanthead/. Its own llms.txt files are generated from the site's data and kept current; read those.
+
+## Site
+
+- [llms.txt (English)](https://simoninhochoi.github.io/distanthead/llms.txt): Index of every page
+- [llms-full.txt (English)](https://simoninhochoi.github.io/distanthead/llms-full.txt): Every page as one Markdown file
+- [Homepage](https://simoninhochoi.github.io/distanthead/)
+
+## Optional
+
+- [llms.txt (Korean)](https://simoninhochoi.github.io/distanthead/ko/llms.txt)
+- [llms-full.txt (Korean)](https://simoninhochoi.github.io/distanthead/ko/llms-full.txt)
